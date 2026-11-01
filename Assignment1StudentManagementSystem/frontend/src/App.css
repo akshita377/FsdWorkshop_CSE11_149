@@ -1,0 +1,198 @@
+
+/* Task 1: General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #333;
+}
+
+/* Task 2: Main application */
+.app {
+    min-height: 100vh;
+}
+
+/* Task 3: Header */
+header {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+/* Task 4: Main content */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+/* Task 5: Form, search and table boxes */
+.form-container,
+.search-container,
+.table-container {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #1e3a8a;
+}
+
+/* Task 6: Form styling */
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+label {
+    font-weight: bold;
+    align-self: center;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #93c5fd;
+    border-color: #2563eb;
+}
+
+/* Task 7: Buttons */
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+form button {
+    grid-column: span 2;
+}
+
+.cancel-btn {
+    background-color: #64748b;
+}
+
+/* Task 8: Search box */
+.search-container input {
+    max-width: 500px;
+}
+
+/* Task 9: Student table */
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+th,
+td {
+    padding: 13px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background-color: #1e3a8a;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f1f5f9;
+}
+
+/* Task 10: Edit and Delete buttons */
+.edit-btn {
+    background-color: #16a34a;
+    margin: 3px;
+}
+
+.delete-btn {
+    background-color: #dc2626;
+    margin: 3px;
+}
+
+/* Task 11: Success and error message */
+.message {
+    background-color: #dbeafe;
+    color: #1e40af;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.message button {
+    background-color: transparent;
+    color: #1e40af;
+    font-size: 20px;
+    padding: 0 8px;
+}
+
+.no-data {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+}
+
+/* Task 12: Footer */
+footer {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+/* Task 13: Responsive design */
+@media (max-width: 600px) {
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    form button {
+        grid-column: span 1;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+}
+
